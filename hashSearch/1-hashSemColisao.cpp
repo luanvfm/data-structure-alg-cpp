@@ -14,6 +14,8 @@ void inserir(int tabela[], int valor) {
     tabela[pos] = valor;
 }
 
+
+
 int buscar(int tabela[], int valorProcurado) {
     int pos = hash(valorProcurado);
     if (tabela[pos] == valorProcurado) {
