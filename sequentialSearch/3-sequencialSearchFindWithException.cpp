@@ -3,8 +3,6 @@
 
 int buscaSequencial(int vetor[], int tamanho, int valorProcurado){
     
-    tamanho = tamanho -1;
-
     for(int i = 0; i < tamanho; i++) {
         if (vetor[i] == valorProcurado) {
             return i;
@@ -17,7 +15,7 @@ int main(){
 
     int vetor[] = {10, 20, 30, 40, 50, 60, 70, 80, 90, 100};
     int tamanho = 10;
-    int valorProcurado = 90;
+    int valorProcurado = 55;
     
     std::cout << buscaSequencial(vetor, tamanho, valorProcurado);
 
